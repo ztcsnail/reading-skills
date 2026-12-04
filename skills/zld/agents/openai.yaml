@@ -1,0 +1,7 @@
+interface:
+  display_name: "zld"
+  short_description: "Batch ebook download via the zlib CLI"
+  default_prompt: "Use $zld to resolve and download these books: "
+
+policy:
+  allow_implicit_invocation: true

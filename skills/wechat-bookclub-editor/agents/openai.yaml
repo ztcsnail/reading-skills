@@ -1,0 +1,7 @@
+interface:
+  display_name: "读书会公众号专业编辑"
+  short_description: "从读书会转写到事实核查、逻辑审计与微信公众号精排交付"
+  brand_color: "#315B4C"
+  default_prompt: "使用 $wechat-bookclub-editor 处理这些读书会音频或转写稿，生成修正版文章、逻辑审计和微信公众号精排HTML。"
+policy:
+  allow_implicit_invocation: true
